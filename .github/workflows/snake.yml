@@ -1,8 +1,6 @@
 name: Contribution snake
 
 on:
-  schedule:
-    - cron: "0 0 * * *" # daily
   workflow_dispatch:
 
 permissions:
