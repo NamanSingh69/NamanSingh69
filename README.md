@@ -9,7 +9,7 @@ I'm Naman Singh, an AI engineer and a computer science student at KIIT, class of
 
 **[Portfolio](https://naman-singh-ai.vercel.app)** &nbsp;·&nbsp; **[Resume](https://drive.google.com/file/d/1brLXm0ZGWZtmCdCVkbxeNSSV9qZ244AK/view)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/naman-singh419)**
 
-<sub>The picture above is measured, not generated: about a quarter of the 61,367 LiDAR points behind <a href="https://aethertwin-showcase.vercel.app">AetherTwin</a>, my digital twin of a robotics lab. Every figure on this page is drawn from real numbers.</sub>
+The picture is measured, not generated: about a quarter of the 61,367 LiDAR points behind [AetherTwin](https://aethertwin-showcase.vercel.app), my digital twin of a robotics lab. The other figures are drawn from real counts too.
 
 <br>
 
@@ -22,9 +22,11 @@ I'm Naman Singh, an AI engineer and a computer science student at KIIT, class of
 
 **Motor-insurance survey software** · freelance, three survey firms, since April 2025
 
-After a crash, a surveyor turns a folder of claim PDFs into a report. My software does the typing: a cloud platform, an offline desktop edition and Android apps. Gemini reads 50+ fields into structured JSON. Depreciation, GST and liability are plain, tested code, because a model should not do the money.
+One dot per ID, policy or licence field, over 197 production reports. Surveyors corrected the 102 orange ones; where those sit in the sheet is illustrative.
 
-<sub>One dot per ID, policy or licence field, measured in production over 197 reports. The 102 orange ones were corrected by the surveyor; their positions are illustrative. Across all 62 scored fields the share left unchanged is 81.7%, so a surveyor still reviews every report. Client work, so the code is private.</sub>
+After a crash, a surveyor turns a folder of claim PDFs into a report. My software does the typing, as a cloud platform, an offline desktop edition and Android apps. **Gemini reads; tested code does the money**, so depreciation, GST and liability never come from a model.
+
+Across all 62 scored fields, 81.7% are left unchanged, so a surveyor still reviews every report. The code is private client work.
 
 <br>
 
@@ -37,9 +39,11 @@ After a crash, a surveyor turns a folder of claim PDFs into a report. My softwar
 
 **Private LLM cluster** · four lab PCs, December 2026 · [how it works](https://iotlab-gpu-cloud.vercel.app)
 
-Qwen4-35B-A3B is a mixture of experts, so the parts each token needs most stay on the GPU and the rest of the experts wait in ordinary RAM. Speculative decoding took it from 34.4 to 47.4 tokens a second. Around it: one gateway, spend caps, a durable task queue, and a cold start that goes from reboot to an answer in 153 seconds.
+One block per 0.1 GB. The frame is the graphics card, the grey blocks are ordinary RAM, and the split is approximate.
 
-<sub>One block per 0.1 GB: in the frame, the 12 GB card with about 10.2 GB in use; beside it, system RAM. The split is approximate. Speeds are from a 3-prompt test of the Q4_K_M build. The four cards are not pooled.</sub>
+Qwen4-35B-A3B is a mixture of experts, so most of its experts can wait in RAM while the card does the rest. **Speculative decoding took it from 34.4 to 47.4 tokens a second** in a 3-prompt test. After a reboot it answers again in 153 seconds, with nobody logged in.
+
+The four cards are not pooled. One gateway, spend caps and a durable task queue sit in front of them.
 
 <br>
 
@@ -52,9 +56,9 @@ Qwen4-35B-A3B is a mixture of experts, so the parts each token needs most stay o
 
 **Exam study-guide pipeline** · Claude Code agents, Python, LaTeX · [demo](https://study-guide-pipeline.vercel.app) · [code](https://github.com/NamanSingh69/exam-study-guide-pipeline)
 
-My first version was a single prompt, and it invented an entire past paper. In this one agents write and gates decide: 2,310 past-paper questions were checked against scans of the real papers. When I fed the transcription gate tampered question banks, it blocked 77 of 77.
+One dot per page, one stack per guide, twelve guides.
 
-<sub>One dot per page, one stack per guide, twelve guides.</sub>
+My first version was a single prompt, and it invented an entire past paper. Now **agents write and gates decide**: 2,310 past-paper questions were checked against scans of the real papers. I also fed the transcription gate tampered question banks, and it blocked 77 of 77.
 
 <br>
 
@@ -66,6 +70,10 @@ My first version was a single prompt, and it invented an entire past paper. In t
 - **Auto-MOM**, which turns a recorded meeting into minutes and action items. [Code](https://github.com/NamanSingh69/Auto-MOM)
 - **Deep-Research**, an async agent that researches the web and YouTube and streams a report. [Code](https://github.com/NamanSingh69/Deep-Research)
 
-**What I work with:** Python, TypeScript, PyTorch, llama.cpp, LiteLLM, FastAPI, Flask, Node.js, React, PostgreSQL, MySQL, Redis, Docker, GCP and Linux.
+## Tools and community
 
-**Community:** I lead the AI/ML domain of KIIT IoT Lab, a student technical society, and I'm Tech Head of Microsoft Learn Student Ambassadors KIIT, where I co-organised a live Turing test with 350+ participants.
+- **Models:** Python, PyTorch, llama.cpp, LiteLLM
+- **Apps:** TypeScript, React, Node.js, FastAPI, Flask
+- **Data and servers:** PostgreSQL, MySQL, Redis, Docker, GCP, Linux
+
+I lead the AI/ML domain of KIIT IoT Lab, a student technical society, and I'm Tech Head of Microsoft Learn Student Ambassadors KIIT, where I co-organised a live Turing test with 350+ participants.
