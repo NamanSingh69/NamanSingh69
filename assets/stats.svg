@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="3 survey firms I built insurance software for; 15 min live run of my LiDAR digital twin on the real sensor rig; 4 lab GPU PCs built into one private LLM service; 350+ participants at the AI hackathon I organized">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="3 survey firms I built insurance software for; 15 min live run of my LiDAR digital twin on the real sensor rig; 4 lab GPU PCs built into one private LLM service; 350+ participants at the live Turing test I organized">
 <defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.07"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs>
 <style>
   .n { font: 700 40px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; fill: #f8fafc; }
@@ -30,6 +30,6 @@
   <rect x="912" y="6" width="288" height="138" rx="14" fill="#0f172a" stroke="#22304d"/>
   <g clip-path="url(#c3)"><rect class="sweep" x="912" y="6" width="120" height="138" fill="url(#sw)" style="animation-delay:1.8s"/></g>
   <rect x="912" y="6" width="5" height="138" rx="2.5" fill="#38bdf8"/>
-  <text class="n" x="936" y="66">350+</text><text class="l" x="936" y="98">participants at the AI</text><text class="l" x="936" y="120">hackathon I organized</text>
+  <text class="n" x="936" y="66">350+</text><text class="l" x="936" y="98">participants at the live</text><text class="l" x="936" y="120">Turing test I organized</text>
 </g>
 </svg>

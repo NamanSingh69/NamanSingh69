@@ -12,9 +12,9 @@ I build LLM systems for real users: inference on hardware I run, schema-enforced
 and the evals that keep them honest. On the side, I work on 3D perception with LiDAR.
 I'm **AI/ML Lead at KIIT IoT Lab** and **Tech Head at Microsoft Learn Student Ambassadors KIIT**,
 and I was an **AI Development Intern at MyRank** (AdaptIQ).
-**Looking for a summer 2027 internship** in AI engineering, LLM evaluation or agentic systems. Projects and results: [naman-singh-ai.vercel.app](https://naman-singh-ai.vercel.app)
+Projects and results: [naman-singh-ai.vercel.app](https://naman-singh-ai.vercel.app)
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="3 survey firms I built insurance software for · 15 min live run of my LiDAR digital twin on the real sensor rig · 4 lab GPU PCs built into one private LLM service · 350+ participants at the AI hackathon I organized"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="3 survey firms I built insurance software for · 15 min live run of my LiDAR digital twin on the real sensor rig · 4 lab GPU PCs built into one private LLM service · 350+ participants at the live Turing test I organized"></p>
 
 ### Featured work
 
