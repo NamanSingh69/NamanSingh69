@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="AetherTwin: LiDAR/RGB-D digital twin of the KIIT IoT Lab: mapping, tracking, path planning; 700+ tests.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="AetherTwin: LiDAR digital twin of the KIIT IoT Lab: 3D mapping on real scans, path planning in simulation.">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#131d36"/></linearGradient>
   <radialGradient id="glow" cx="0.85" cy="0.25" r="0.6"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.20"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
@@ -20,6 +20,6 @@
 <text class="t" x="28" y="52">AetherTwin</text>
 <rect x="28" y="66" width="303" height="22" rx="11" fill="#2dd4bf"/>
 <text class="p" x="35" y="81.5">Live demo · 15-min run on the real rig</text>
-<text class="d" x="28" y="124">LiDAR/RGB-D digital twin of the KIIT IoT Lab:</text><text class="d" x="28" y="148">mapping, tracking, path planning; 700+ tests.</text>
+<text class="d" x="28" y="124">LiDAR digital twin of the KIIT IoT Lab: 3D mapping</text><text class="d" x="28" y="148">on real scans, path planning in simulation.</text>
 <text class="k" x="28" y="198">Python · PyTorch · Open3D · FastAPI · Three.js</text>
 </svg>
