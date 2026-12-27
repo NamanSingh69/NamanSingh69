@@ -64,6 +64,8 @@ My first version was a single prompt, and it invented an entire past paper. Now 
 
 ## Merged into other people's projects
 
+Five pull requests in four projects, all December 2026.
+
 - **[Unstructured](https://github.com/Unstructured-IO/unstructured)**: numbers in HTML table cells stay whole ([#5024](https://github.com/Unstructured-IO/unstructured/pull/5024)), and elements of an Excel sheet no longer link to a title on another sheet ([#5054](https://github.com/Unstructured-IO/unstructured/pull/5054)).
 - **[RF-DETR](https://github.com/roboflow/rf-detr)** by Roboflow: right class names after training on COCO-format data ([#1958](https://github.com/roboflow/rf-detr/pull/1958)), in release 1.14.1.
 - **[docTR](https://github.com/mindee/doctr)**: text lines of skewed scans no longer come out split and mixed ([#2296](https://github.com/mindee/doctr/pull/2296)).
