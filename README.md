@@ -20,11 +20,11 @@ The picture is measured, not generated: about a quarter of the 61,367 LiDAR poin
   <img src="figures/fields-light.svg" width="100%" alt="1,301 dots, one per checked field. 1,199 stay in the sheet in blue. The 102 a surveyor corrected have dropped out below it in orange.">
 </picture></p>
 
-**Motor-insurance survey software** · freelance, three survey firms, since April 2025
+**Motor-insurance survey software** · freelance, three clients, since April 2025
 
 One dot per ID, policy or licence field, over 197 production reports. Surveyors corrected the 102 orange ones; where those sit in the sheet is illustrative.
 
-After a crash, a surveyor turns a folder of claim PDFs into a report. My software does the typing, as a cloud platform, an offline desktop edition and Android apps. **Gemini reads; tested code does the money**, so depreciation, GST and liability never come from a model.
+After a crash, a surveyor turns a folder of claim PDFs into a report. My software does the typing, as a cloud platform, an offline desktop edition and Android apps. **Gemini reads; tested code does the money**, so depreciation, GST and liability never come from a model. Two firms use it now; both were referred by my first client, who had bought an earlier version.
 
 Across all 62 scored fields, 81.7% are left unchanged, so a surveyor still reviews every report. The code is private client work.
 
@@ -41,7 +41,7 @@ Across all 62 scored fields, 81.7% are left unchanged, so a surveyor still revie
 
 One block per 0.1 GB. The frame is the graphics card, the grey blocks are ordinary RAM, and the split is approximate.
 
-Qwen4-35B-A3B is a mixture of experts, so most of its experts can wait in RAM while the card does the rest. **Speculative decoding took it from 34.4 to 47.4 tokens a second** in a 3-prompt test. After a reboot it answers again in 153 seconds, with nobody logged in.
+Qwen4-35B-A3B is a mixture of experts, so most of its experts can wait in RAM while the card does the rest. **In a 40-task coding test it went from 33 to 71 tokens a second in ten days**, with 39 tasks solved both times: a smaller build, speculative decoding, and [a public llama.cpp version](https://github.com/sudoingX/llama.cpp) that caches experts on the card. The two runs were on two PCs with the same card. After a reboot it answers again in 153 seconds, with nobody logged in.
 
 The four cards are not pooled. One gateway, spend caps and a durable task queue sit in front of them.
 
@@ -59,6 +59,15 @@ The four cards are not pooled. One gateway, spend caps and a durable task queue 
 One dot per page, one stack per guide, twelve guides.
 
 My first version was a single prompt, and it invented an entire past paper. Now **agents write and gates decide**: 2,310 past-paper questions were checked against scans of the real papers. I also fed the transcription gate tampered question banks, and it blocked 77 of 77.
+
+<br>
+
+## Merged into other people's projects
+
+- **[Unstructured](https://github.com/Unstructured-IO/unstructured)**: numbers in HTML table cells stay whole ([#5024](https://github.com/Unstructured-IO/unstructured/pull/5024)), and elements of an Excel sheet no longer link to a title on another sheet ([#5054](https://github.com/Unstructured-IO/unstructured/pull/5054)).
+- **[RF-DETR](https://github.com/roboflow/rf-detr)** by Roboflow: right class names after training on COCO-format data ([#1958](https://github.com/roboflow/rf-detr/pull/1958)), in release 1.14.1.
+- **[docTR](https://github.com/mindee/doctr)**: text lines of skewed scans no longer come out split and mixed ([#2296](https://github.com/mindee/doctr/pull/2296)).
+- **[Mesa](https://github.com/mesa/mesa)**: an error message that now says what to do ([#5258](https://github.com/mesa/mesa/pull/5258)).
 
 <br>
 
