@@ -56,7 +56,7 @@ The four cards are not pooled. One gateway, spend caps and a durable task queue 
 
 **Exam study-guide pipeline** · Claude Code agents, Python, LaTeX · [demo](https://study-guide-pipeline.vercel.app) · [code](https://github.com/NamanSingh69/exam-study-guide-pipeline)
 
-One dot per page, one stack per guide, twelve guides.
+One dot per page, one stack per guide, twelve guides, used by more than 3,000 students.
 
 My first version was a single prompt, and it invented an entire past paper. Now **agents write and gates decide**: 2,310 past-paper questions were checked against scans of the real papers. I also fed the transcription gate tampered question banks, and it blocked 77 of 77.
 
@@ -73,7 +73,7 @@ My first version was a single prompt, and it invented an entire past paper. Now 
 
 ## Also built
 
-- **AetherTwin**, the lab in the picture at the top. A Raspberry Pi 5 and a LiDAR on a hand-pushed cart, a live 3D map on a GPU laptop. Built in a team of six; I designed the system and wrote the software. [Demo](https://aethertwin-showcase.vercel.app) · [code](https://github.com/NamanSingh69/aethertwin-lab)
+- **AetherTwin**, the lab in the picture at the top. A Raspberry Pi 5 and a LiDAR on a hand-pushed cart, a live 3D map on a GPU laptop. A six-person robotics project in which I was the sole developer, end to end. [Demo](https://aethertwin-showcase.vercel.app) · [code](https://github.com/NamanSingh69/aethertwin-lab)
 - **AdaptIQ**, an adaptive study planner at MyRank, where I was an AI development intern. Five Gemini agents, with nine hard planning rules kept in code. [Site](https://sp.myranktech.com)
 - **Gemini-Jailbreak**, a teaching demo that shows Gemini's answers with and without a known jailbreak prompt. [Code](https://github.com/NamanSingh69/Gemini-Jailbreak)
 - **Auto-MOM**, which turns a recorded meeting into minutes and action items. [Code](https://github.com/NamanSingh69/Auto-MOM)
