@@ -64,11 +64,13 @@ My first version was a single prompt, and it invented an entire past paper. Now 
 
 ## Merged into other people's projects
 
-Five pull requests in four projects, all December 2026.
+Seven pull requests in six projects, all December 2026.
 
 - **[Unstructured](https://github.com/Unstructured-IO/unstructured)**: numbers in HTML table cells stay whole ([#5024](https://github.com/Unstructured-IO/unstructured/pull/5024)), and elements of an Excel sheet no longer link to a title on another sheet ([#5054](https://github.com/Unstructured-IO/unstructured/pull/5054)).
 - **[RF-DETR](https://github.com/roboflow/rf-detr)** by Roboflow: right class names after training on COCO-format data ([#1958](https://github.com/roboflow/rf-detr/pull/1958)), in release 1.14.1.
 - **[docTR](https://github.com/mindee/doctr)**: text lines of skewed scans no longer come out split and mixed ([#2296](https://github.com/mindee/doctr/pull/2296)).
+- **[statsmodels](https://github.com/statsmodels/statsmodels)**: repeated-measures ANOVA no longer leaves out a factor without a warning ([#12607](https://github.com/statsmodels/statsmodels/pull/12607)).
+- **[RunAnywhere](https://github.com/RunanywhereAI/runanywhere-sdks)**: its C++ chat server for local LLMs no longer refuses a request over an empty optional field ([#1521](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1521)).
 - **[Mesa](https://github.com/mesa/mesa)**: an error message that now says what to do ([#5258](https://github.com/mesa/mesa/pull/5258)).
 
 <br>
