@@ -41,7 +41,7 @@ Across all 62 scored fields, 81.7% are left unchanged, so a surveyor still revie
 
 One block per 0.1 GB. The frame is the graphics card, the grey blocks are ordinary RAM, and the split is approximate.
 
-Qwen4-35B-A3B is a mixture of experts, so most of its experts can wait in RAM while the card does the rest. **In a 40-task coding test it went from 33 to 71 tokens a second in ten days**, with 39 tasks solved both times: a smaller build, speculative decoding, and [a public llama.cpp version](https://github.com/sudoingX/llama.cpp) that caches experts on the card. The two runs were on two PCs with the same card. After a reboot it answers again in 153 seconds, with nobody logged in.
+Qwen4-35B-A3B is a mixture of experts, so most of its experts can wait in RAM while the card does the rest. **In a 40-task coding test it went from 33 to 71 tokens a second in ten days**, with 39 tasks solved both times: a smaller 20.5 GB build of the same model, speculative decoding, and [a public llama.cpp version](https://github.com/sudoingX/llama.cpp) that caches experts on the card. The two runs were on two PCs with the same card. After a reboot it answers again in 153 seconds, with nobody logged in.
 
 The four cards are not pooled. One gateway, spend caps and a durable task queue sit in front of them.
 
@@ -58,7 +58,7 @@ The four cards are not pooled. One gateway, spend caps and a durable task queue 
 
 One dot per page, one stack per guide, twelve guides, used by more than 3,000 students.
 
-My first version was a single prompt, and it invented an entire past paper. Now **agents write and gates decide**: 2,310 past-paper questions were checked against scans of the real papers. I also fed the transcription gate tampered question banks, and it blocked 77 of 77.
+My first version was a single prompt, and it invented an entire past paper. Now **agents write and gates decide**: 2,310 past-paper questions were checked against scans of the real papers. I also fed the transcription gate tampered question banks, and it blocked 77 of 77. That is the stricter gate of December; 2,139 of the 2,310 pass it without a note.
 
 <br>
 
