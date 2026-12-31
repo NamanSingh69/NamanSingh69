@@ -64,9 +64,10 @@ My first version was a single prompt, and it invented an entire past paper. Now 
 
 ## Merged into other people's projects
 
-Sixteen pull requests in eleven projects, all December 2026.
+Eighteen pull requests in thirteen projects, all December 2026.
 
 - **[Ruby on Rails](https://github.com/rails/rails)**: `merge`, `rewhere` and `unscope` now also find a negated condition such as an excluded range, so queries no longer lose rows ([#61154](https://github.com/rails/rails/pull/61154)).
+- **[Apache HttpClient](https://github.com/apache/httpcomponents-client)**: refreshing a stale page in the background no longer leaks its connection in the asynchronous cache ([#3365](https://github.com/apache/httpcomponents-client/pull/3365)).
 - **[Unstructured](https://github.com/Unstructured-IO/unstructured)**: numbers in HTML table cells stay whole ([#5024](https://github.com/Unstructured-IO/unstructured/pull/5024)), and elements of an Excel sheet no longer link to a title on another sheet ([#5054](https://github.com/Unstructured-IO/unstructured/pull/5054)).
 - **[RF-DETR](https://github.com/roboflow/rf-detr)** by Roboflow: right class names after training on COCO-format data ([#1958](https://github.com/roboflow/rf-detr/pull/1958)), in release 1.14.1.
 - **[Trackers](https://github.com/roboflow/trackers)** by Roboflow: SORT and ByteTrack no longer return boxes turned inside out ([#701](https://github.com/roboflow/trackers/pull/701)).
@@ -75,6 +76,7 @@ Sixteen pull requests in eleven projects, all December 2026.
 - **[statsmodels](https://github.com/statsmodels/statsmodels)**: repeated-measures ANOVA no longer leaves out a factor without a warning ([#12607](https://github.com/statsmodels/statsmodels/pull/12607)); the bootstrap of a mediation analysis keeps each row of data together ([#12609](https://github.com/statsmodels/statsmodels/pull/12609)); influence measures of a hurdle model belong to the right observation again ([#12608](https://github.com/statsmodels/statsmodels/pull/12608)).
 - **[RunAnywhere](https://github.com/RunanywhereAI/runanywhere-sdks)**: its C++ chat server for local LLMs no longer refuses a request over an empty optional field ([#1521](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1521)), and a rejected output schema reaches streaming callers with its error message ([#1642](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1642)).
 - **[Semantic Router](https://github.com/aurelio-labs/semantic-router)**: in a chain of routers, the next one is now asked when the first is not sure enough after calibration ([#931](https://github.com/aurelio-labs/semantic-router/pull/931)).
+- **[Apache POI](https://github.com/apache/poi)**: fractions of a second and long elapsed times from Excel files are no longer shown wrong ([#1806](https://github.com/apache/poi/pull/1806)).
 - **[pyjanitor](https://github.com/pyjanitor-devs/pyjanitor)**: `clean_names` no longer crashes on the values of a categorical column ([#1930](https://github.com/pyjanitor-devs/pyjanitor/pull/1930)).
 - **[Mesa](https://github.com/mesa/mesa)**: an error message that now says what to do ([#5258](https://github.com/mesa/mesa/pull/5258)).
 
