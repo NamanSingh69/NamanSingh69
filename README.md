@@ -64,11 +64,11 @@ My first version was a single prompt, and it invented an entire past paper. Now 
 
 ## Merged into other people's projects
 
-Twenty-one pull requests in fifteen projects, all December 2026.
+Twenty-four pull requests in fifteen projects, December 2026 and January 2027.
 
 - **[Ruby on Rails](https://github.com/rails/rails)**: `merge`, `rewhere` and `unscope` now also find a negated condition such as an excluded range, so queries no longer lose rows ([#61154](https://github.com/rails/rails/pull/61154)); a block given to `where.associated` or `where.missing` now filters the right records when the association points to the model's own table ([#61305](https://github.com/rails/rails/pull/61305)).
 - **[Apache Groovy](https://github.com/apache/groovy)**: `<=>` between two numbers of different types no longer crashes in statically compiled code ([#3492](https://github.com/apache/groovy/pull/3492)).
-- **[Apache HttpClient](https://github.com/apache/httpcomponents-client)**: refreshing a stale page in the background no longer leaks its connection in the asynchronous cache ([#3365](https://github.com/apache/httpcomponents-client/pull/3365)).
+- **[Apache HttpClient](https://github.com/apache/httpcomponents-client)**: refreshing a stale page in the background no longer leaks its connection in the asynchronous cache ([#3365](https://github.com/apache/httpcomponents-client/pull/3365)), and one refresh that fails at once no longer stops the later ones ([#3374](https://github.com/apache/httpcomponents-client/pull/3374)); cached answers no longer arrive without their content after a `HEAD` request ([#3372](https://github.com/apache/httpcomponents-client/pull/3372)) or for a `QUERY` request ([#3373](https://github.com/apache/httpcomponents-client/pull/3373)).
 - **[Unstructured](https://github.com/Unstructured-IO/unstructured)**: numbers in HTML table cells stay whole ([#5024](https://github.com/Unstructured-IO/unstructured/pull/5024)), and elements of an Excel sheet no longer link to a title on another sheet ([#5054](https://github.com/Unstructured-IO/unstructured/pull/5054)).
 - **[RF-DETR](https://github.com/roboflow/rf-detr)** by Roboflow: right class names after training on COCO-format data ([#1958](https://github.com/roboflow/rf-detr/pull/1958)), in release 1.14.1.
 - **[Trackers](https://github.com/roboflow/trackers)** by Roboflow: SORT and ByteTrack no longer return boxes turned inside out ([#701](https://github.com/roboflow/trackers/pull/701)).
