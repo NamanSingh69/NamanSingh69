@@ -64,9 +64,9 @@ My first version was a single prompt, and it invented an entire past paper. Now 
 
 ## Merged into other people's projects
 
-Twenty pull requests in fifteen projects, all December 2026.
+Twenty-one pull requests in fifteen projects, all December 2026.
 
-- **[Ruby on Rails](https://github.com/rails/rails)**: `merge`, `rewhere` and `unscope` now also find a negated condition such as an excluded range, so queries no longer lose rows ([#61154](https://github.com/rails/rails/pull/61154)).
+- **[Ruby on Rails](https://github.com/rails/rails)**: `merge`, `rewhere` and `unscope` now also find a negated condition such as an excluded range, so queries no longer lose rows ([#61154](https://github.com/rails/rails/pull/61154)); a block given to `where.associated` or `where.missing` now filters the right records when the association points to the model's own table ([#61305](https://github.com/rails/rails/pull/61305)).
 - **[Apache Groovy](https://github.com/apache/groovy)**: `<=>` between two numbers of different types no longer crashes in statically compiled code ([#3492](https://github.com/apache/groovy/pull/3492)).
 - **[Apache HttpClient](https://github.com/apache/httpcomponents-client)**: refreshing a stale page in the background no longer leaks its connection in the asynchronous cache ([#3365](https://github.com/apache/httpcomponents-client/pull/3365)).
 - **[Unstructured](https://github.com/Unstructured-IO/unstructured)**: numbers in HTML table cells stay whole ([#5024](https://github.com/Unstructured-IO/unstructured/pull/5024)), and elements of an Excel sheet no longer link to a title on another sheet ([#5054](https://github.com/Unstructured-IO/unstructured/pull/5054)).
@@ -78,7 +78,7 @@ Twenty pull requests in fifteen projects, all December 2026.
 - **[RunAnywhere](https://github.com/RunanywhereAI/runanywhere-sdks)**: its C++ chat server for local LLMs no longer refuses a request over an empty optional field ([#1521](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1521)), and a rejected output schema reaches streaming callers with its error message ([#1642](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1642)).
 - **[Semantic Router](https://github.com/aurelio-labs/semantic-router)**: in a chain of routers, the next one is now asked when the first is not sure enough after calibration ([#931](https://github.com/aurelio-labs/semantic-router/pull/931)).
 - **[Apache Paimon](https://github.com/apache/paimon)**: reading a primary key table with a filter and a limit no longer misses matching rows ([#12367](https://github.com/apache/paimon/pull/12367)).
-- **[Apache POI](https://github.com/apache/poi)**: fractions of a second and long elapsed times from Excel files are no longer shown wrong ([#1806](https://github.com/apache/poi/pull/1806)).
+- **[Apache POI](https://github.com/apache/poi)**: fractions of a second and long elapsed times from Excel files are no longer shown wrong ([#1806](https://github.com/apache/poi/pull/1806)). Not counted above: a maintainer took my commit for `SUMPRODUCT`, `MATCH`, `SMALL` and `LARGE` into another pull request and merged it with me as co-author ([#1815](https://github.com/apache/poi/pull/1815)).
 - **[pyjanitor](https://github.com/pyjanitor-devs/pyjanitor)**: `clean_names` no longer crashes on the values of a categorical column ([#1930](https://github.com/pyjanitor-devs/pyjanitor/pull/1930)).
 - **[Mesa](https://github.com/mesa/mesa)**: an error message that now says what to do ([#5258](https://github.com/mesa/mesa/pull/5258)).
 
