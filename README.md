@@ -18,7 +18,7 @@ I'm Naman Singh, an AI engineer and a computer science student at KIIT, class of
 
 ## Open source
 
-**24 pull requests merged in 15 projects** · [see all](https://github.com/search?q=author%3ANamanSingh69+is%3Apr+is%3Amerged+-user%3ANamanSingh69+merged%3A%3E%3D2026-12-01&type=pullrequests)
+**30 pull requests merged in 17 projects** · [see all](https://github.com/search?q=author%3ANamanSingh69+is%3Apr+is%3Amerged+-user%3ANamanSingh69+merged%3A%3E%3D2026-12-01&type=pullrequests)
 
 - **Ruby on Rails**: two database-layer bugs that returned wrong query results ([#61154](https://github.com/rails/rails/pull/61154), [#61305](https://github.com/rails/rails/pull/61305))
 - **Unstructured**: numbers split apart in HTML tables ([#5024](https://github.com/Unstructured-IO/unstructured/pull/5024))
